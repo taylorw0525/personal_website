@@ -1,0 +1,74 @@
+/* --- SECTION CONTAINER --- */
+.about-me-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Aligns content to the top to leave room for the title */
+  align-items: center;
+  background: linear-gradient(to bottom, #cdadef, #91bdf6);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* --- ABOUT ME TITLE --- */
+.top-section-title {
+  font-size: 4rem;
+  font-weight: 800;
+  color: rgb(251, 246, 246);
+  margin-bottom: -80px; /* Pulls the content below closer to the title */
+  letter-spacing: 2px;
+  z-index: 10; /* Ensures the title stays above background elements */
+  margin-top: 80px;
+}
+
+/* --- CONTENT LAYOUT --- */
+.about-layout-container {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: row; /* Aligns Text Card and Profile Picture side-by-side */
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 90%;
+  max-width: 1600px;
+  margin-top: 0px;
+}
+
+/* --- CARD --- */
+.about-card {
+  flex: 2;
+  min-width: 650px; /* Prevents the card from getting too narrow on medium screens */
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px); /* Safari support for blur */
+  border-radius: 40px;
+  padding: 50px;
+  box-shadow: 0 20px 10px rgba(0, 0, 0, 0.05);
+  border: 3px solid rgba(189, 89, 235, 0.802);
+  margin-right: -120px;
+}
+
+/* Hi! I'm Taylor- */
+.about-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+.about-description p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #475569;
+}
+
+.profile-side {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end; /* This moves the image to the far right */
+  align-items: center;
+  margin-right: -140px;
+}
