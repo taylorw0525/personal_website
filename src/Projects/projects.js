@@ -7,7 +7,7 @@ const projectData = [
   {
     id: 1,
     title: 'Personal Portfolio Website',
-    link: 'https://github.com/yourusername/project-one',
+    link: 'https://github.com/taylorw0525/personal_website',
     desc: 'A responsive personal portfolio website built using React.js to showcase my projects, skills, and experience.',
   },
   {
