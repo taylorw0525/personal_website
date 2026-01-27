@@ -152,3 +152,44 @@
   background: rgba(255, 255, 255, 0.4);
   transform: translateY(-5px);
 }
+
+@media (max-width: 768px) {
+  /* 1. Shrink the main name so it fits on one line */
+  .name-display {
+    font-size: 3.5rem !important; /* Scaled down from 10rem */
+    margin-bottom: 10px !important;
+    white-space: normal; /* Allows it to wrap if the name is long */
+  }
+
+  /* 2. Shrink the typewriter subtitle */
+  .subtitle {
+    font-size: 1.2rem !important;
+    min-height: 1.5em; /* Prevents jumping when text changes */
+  }
+
+  /* 3. Bring the buttons up and make them smaller */
+  .button-group {
+    margin-top: 40px !important; /* Reduced from 100px */
+    gap: 12px !important;
+    padding: 0 20px;
+  }
+
+  .contact-btn {
+    padding: 10px 20px !important;
+    font-size: 0.9rem !important;
+    min-width: 120px; /* Ensures buttons don't look tiny */
+  }
+
+  /* 4. Lower the wave container so it doesn't overlap the text */
+  .wave-container {
+    height: 150px !important; /* Shorter waves */
+  }
+
+  /* 5. Ensure the section doesn't force a scroll */
+  .cover-section {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}

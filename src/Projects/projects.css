@@ -194,14 +194,42 @@
 
 /* Responsive design for mobile devices */
 @media (max-width: 950px) {
+  .projects-title {
+    font-size: 2rem !important;
+    margin-bottom: 40px !important;
+    margin-top: 10 !important;
+    text-align: center;
+    letter-spacing: 1px !important;
+  }
   .projects-grid {
     grid-template-columns: 1fr;
-    width: 100%;
-    max-width: 500px;
+    /* Reduce the overall width of the column to make cards look smaller */
+    width: 85%;
+    max-width: 340px;
+    margin: 0 auto;
+    gap: 20px;
+  }
+
+  .project-card {
+    /* Reduce padding and height to shrink the card's "body" */
+    padding: 5px !important;
+    min-height: 140px !important;
+  }
+
+  .project-card h3 {
+    /* Scale down the text size */
+    font-size: 1rem !important;
+    margin-bottom: 8px;
+  }
+
+  .project-card p {
+    font-size: 0.8rem !important;
+    line-height: 1.4;
   }
 
   .project-card:nth-child(5):last-child {
     grid-column: auto;
     width: 100%;
+    height: auto;
   }
 }

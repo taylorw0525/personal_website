@@ -1,15 +1,47 @@
 .app-container {
-    position: relative;
-    width: 100%;
+  position: relative;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff; /* Default white */
+}
+
+section {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Everything inside this block only happens on mobile screens */
+@media screen and (max-width: 768px) {
+  /* 1. Force Flexbox containers to stack vertically */
+  .your-container-class,
+  .hero-section,
+  .nav-links {
+    flex-direction: column !important;
+    align-items: center;
+    text-align: center;
   }
-  
-  body {
-    margin: 0;
-    padding: 0;
-    background-color: #ffffff; /* Default white */
+
+  /* 2. Force Grid layouts to a single column */
+  .grid-container {
+    grid-template-columns: 1fr !important;
   }
-  
-  section {
-    min-height: 100vh;
-    width: 100%;
+
+  /* 3. Ensure images don't "poke out" the side */
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+    height: auto;
   }
+
+  /* 4. Remove fixed widths */
+  .sidebar,
+  .box {
+    width: 100% !important;
+    margin: 10px 0;
+  }
+}

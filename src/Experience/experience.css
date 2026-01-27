@@ -159,3 +159,41 @@ h3 {
   height: 100%;
   object-fit: contain; /* Ensures logo doesn't stretch */
 }
+
+/* Mobile Overrides */
+@media screen and (max-width: 768px) {
+  /* Shrink the large title to fit on one or two lines */
+  .section-title {
+    font-size: 1.8rem !important;
+    margin-bottom: 10px !important;
+    margin-top: -60px !important;
+    text-align: center;
+  }
+
+  /* Reduce the height of the card stage */
+  .cards-stage {
+    height: 390px !important;
+  }
+
+  /* Shrink the cards so they don't hit the screen edges */
+  .card-3d-container {
+    width: 270px !important;
+    height: 470px !important;
+  }
+
+  /* Reduce padding inside the cards */
+  .card-content {
+    padding: 2px !important;
+  }
+
+  .card-content h3 {
+    font-size: 1.1rem !important;
+  }
+
+  /* Shrink navigation buttons */
+  .nav-btn {
+    width: 25px !important;
+    height: 25px !important;
+    font-size: 1rem !important;
+  }
+}

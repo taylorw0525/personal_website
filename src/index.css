@@ -1,9 +1,44 @@
 /* stop horizontal scrolling */
-html, body {
-  margin: 0;
-  max-width: 100%;
+html,
+body {
   overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
 }
 
-*, *::before, *::after { box-sizing: border-box; }
-img, video, canvas, svg { max-width: 100%; height: auto; display: block; }
+* {
+  box-sizing: border-box;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Global Mobile Fix */
+@media (max-width: 768px) {
+  /* Forces any side-by-side flex containers to stack vertically */
+  .hero-container,
+  .project-grid,
+  .about-section {
+    flex-direction: column !important;
+    padding: 40px 20px !important;
+  }
+
+  /* Ensures text doesn't hit the very edge of the phone screen */
+  p,
+  h1,
+  h2 {
+    max-width: 100%;
+    word-wrap: break-word;
+  }
+}
