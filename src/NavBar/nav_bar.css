@@ -52,22 +52,30 @@ html {
   cursor: pointer;
 }
 
-@media (max-width: 70px) {
+/* Change (max-width: 70px) to (max-width: 768px) */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 8px 20px; /* Less padding on small screens */
+  }
+
   .nav-links {
-    display: none;
+    display: none; /* Hide links by default on mobile */
     position: absolute;
-    right: 24px;
-    top: 58px;
-    width: 200px;
-    flex-direction: column;
+    right: 0;
+    top: 100%; /* Positions it right below the navbar */
+    width: 100%;
+    flex-direction: column; /* Stacks them in a straight line */
     background: #0d1117;
-    border-radius: 8px;
-    padding: 10px 0;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   }
+
   .nav-links.active {
-    display: flex;
+    display: flex; /* Shows the vertical list when "open" is true */
   }
+
   .menu-icon {
-    display: block;
+    display: block; /* Shows the hamburger icon */
   }
 }

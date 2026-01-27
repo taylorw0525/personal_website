@@ -54,10 +54,32 @@ const CardData = [
 
 // Experience Card Component
 const ExperienceCard = ({ item, isCenter, direction, onClick }) => {
+  // Check screen width for responsive math
+  const isMobile = window.innerWidth < 768;
+
   const variants = {
-    center: { x: '0%', scale: 1.1, zIndex: 5, opacity: 1, rotateY: 0 },
-    left: { x: '-60%', scale: 0.8, zIndex: 2, opacity: 0.5, rotateY: -35 },
-    right: { x: '60%', scale: 0.8, zIndex: 2, opacity: 0.5, rotateY: 35 },
+    center: {
+      x: '0%',
+      scale: isMobile ? 0.85 : 1.1,
+      zIndex: 5,
+      opacity: 1,
+      rotateY: 0,
+    },
+    // Reduce x to keep side cards from hitting the edge
+    left: {
+      x: isMobile ? '-25%' : '-60%',
+      scale: 0.6,
+      zIndex: 2,
+      opacity: 0.4,
+      rotateY: -20,
+    },
+    right: {
+      x: isMobile ? '25%' : '60%',
+      scale: 0.6,
+      zIndex: 2,
+      opacity: 0.4,
+      rotateY: 20,
+    },
     hidden: { x: '0%', scale: 0.5, zIndex: 0, opacity: 0 },
   };
 
