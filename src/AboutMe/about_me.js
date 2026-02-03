@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion'; //
+import { motion } from 'framer-motion'; 
 import './about_me.css';
 import Profile from './ProfilePic/profile';
 
